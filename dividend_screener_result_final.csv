@@ -1,13 +1,574 @@
 yf_ticker|name|GICS Sector L1|GICS Sector L2|price|Yield (%)|Growth 3y (%)|Score|Divs TTM|Currency
+XY7D.DE|Global X S&P 500 Covered Call UCITS ETF USD Dist|Broad Market / Other|Broad Market / Other|14.33|12.07|35.79|17.07|15|EUR
+WINC.DE|iShares World Eqt High Income Actv UCITS ETF USD D|Broad Market / Other|Broad Market / Other|5.19|11.71|61.2|16.71|7|EUR
+JEQP.DE|JPMorgan NASDAQ Eqt Prem Inc Actv UCITS ETF USD D|Information Technology|Technology Hardware & Software|23.93|11.17|283.39|16.17|12|EUR
+FFGH.DE|Fidelity Gl HY Crp Bd Rs Enh PAB UCITS ETF Inc USD|Broad Market / Other|Broad Market / Other|4.65|11.06|16.23|16.06|7|EUR
+JGPI.DE|JPM Global Eq Prem Inc Active UCITS ETF USD (dist)|Broad Market / Other|Broad Market / Other|25.5|7.83|12.86|12.83|13|EUR
+HYLE.DE|iShares Global High Yield Corp Bond UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|4.08|7.68|14.93|12.68|4|EUR
+INCU.DE|iShares US Equity High Income Actv UCITS ETF USD D|Broad Market / Other|Broad Market / Other|5.21|7.66|39.08|12.66|6|EUR
+FYUE.DE|Fidelity USD HY Crp Bd Rs Enh PAB UCITS ETFIncEURH|Broad Market / Other|Broad Market / Other|4.52|12.6||12.6|7|EUR
+IBC9.DE|iShares Global HY Corp Bond UCITS ETF USD Dist|Fixed Income|Bonds|78.21|7.3|14.54|12.3|4|EUR
+UIMB.DE|UBS BBG TIPS 10+ UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|8.05|7.17|5.09|12.17|2|EUR
+EH1Y.DE|iShares Broad EUR High Yield Corp Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|4.71|6.99|7.1|11.99|4|EUR
+JEIP.DE|JPMorgan US Eqt Premium Inc Active UCITS ETF USD D|Broad Market / Other|Broad Market / Other|23.24|6.95|232.26|11.95|12|EUR
+SELD.DE|Amundi Stoxx Europe Select Dividend 30 UCITS ETF D|Broad Market / Other|Broad Market / Other|23.83|6.59|26.57|11.59|1|EUR
+SEAD.DE|UBS J.P. Morgan USD EM Diversified Bond 1-5 UCITS hEUR dis ETF|Fixed Income|Bonds|9.14|7.09|4.47|11.55|2|EUR
+FFGC.DE|Fidelity Global Government Bond Climate Aware UCITS - EUR Hedged Inc ETF|Fixed Income|Bonds|4.64|6.54|28.65|11.54|7|EUR
+JEQE.DE|JPM Nasdaq Equity Premium Income Active UCITS EUR Hedged dist ETF|Information Technology|Technology Hardware & Software|20.59|11.53||11.53|12|EUR
+LYXE.DE|Amundi USD High Yield Corp Bd ESG UCITS ETF EURH D|Fixed Income|Bonds|68.36|6.52|33.3|11.52|1|EUR
+FYUI.DE|Fidelity USD HY Crp Bd Rs Enh PAB UCITS ETFInc USD|Broad Market / Other|Broad Market / Other|4.45|11.37||11.37|7|EUR
+SY7D.DE|Global X EURO STOXX 50 Covered Call UCITS - EUR Distributing ETF|Broad Market / Other|Broad Market / Other|14.81|11.08||11.08|12|EUR
+ASWL.DE|Rex Tech Innovation Inc & Growth UCITS ETF USD Dis|Information Technology|Technology Hardware & Software|23.23|11.02||11.02|10|EUR
+FEUI.DE|Fidelity Europe Quality Income UCITS - Inc EUR ETF|Broad Market / Other|Broad Market / Other|7.66|5.94|37.35|10.94|7|EUR
+INDA.DE|Amundi STOXX Europe 600 Banks UCITS Dist ETF|Financials|Banks & Financial Services|85.95|5.64|30.0|10.64|1|EUR
+FYEQ.DE|Fidelity Emerging Markets Quality Income UCITS - Inc USD ETF|Broad Market / Other|Broad Market / Other|6.79|5.62|46.3|10.62|7|EUR
+UEFE.DE|UBS JPM EM Mlt-Fc Enhcd LC Bond UCITS ETF USD dis|Fixed Income|Bonds|11.77|5.54|7.07|10.54|2|EUR
+UEF9.DE|UBS Core BBG US Liquid Corp UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|13.23|5.26|5.07|10.26|2|EUR
+IM2A.DE|BNPPE FTSEEPRA/NAREITEurozone Capped UCITS ETF QDD|Broad Market / Other|Broad Market / Other|6.21|5.15|26.49|10.15|4|EUR
+EXSH.DE|iShares STOXX Europe Select Dividend 30 UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|26.98|5.06|17.82|10.06|4|EUR
+FRC4.DE|UBS BBG Euro Inflation Linked 10+ UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|14.25|4.93|28.05|9.93|2|EUR
+IUS7.DE|iShares JP Morgan $ EM Bond UCITS ETF USD Dis|Fixed Income|Bonds|81.51|5.68|4.12|9.8|12|EUR
+PR1P.DE|Amundi Core USD Corporate Bond UCITS Dist ETF|Fixed Income|Bonds|15.48|5.05|4.64|9.69|1|EUR
+CBUS.DE|iShares Core UK Gilts UCITS EUR Hedged (Dist) ETF|Broad Market / Other|Broad Market / Other|4.36|4.67|8.31|9.67|2|EUR
+BS30.DE|Invesco BlltShs 2030 USD Crp Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|4.62|4.47|31.5|9.47|4|EUR
+GLBD.DE|Invesco Gl Crp Bd ESG Cl Transition UCITS ETF Dist|Broad Market / Other|Broad Market / Other|4.6|4.45|23.26|9.45|4|EUR
+BS29.DE|Invesco BlltShs 2029 USD Crp Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|4.85|4.44|31.96|9.44|4|EUR
+IQQX.DE|iShares Asia Pacific Dividend UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|28.19|4.43|5.3|9.43|4|EUR
+BAT3.DE|L&G UK Quality Div Gbp Dist|Broad Market / Other|Broad Market / Other|15.42|4.35|9.54|9.35|4|EUR
+EXH6.DE|iShares STOXX Europe 600 Media UCITS (DE) ETF|Communication Services|Communication Services|36.44|4.34|49.46|9.34|3|EUR
+IBCQ.DE|iShares Global Corp Bond EUR Hedged UCITS (Dist) ETF|Fixed Income|Bonds|81.37|4.35|4.96|9.31|2|EUR
+IQQA.DE|iShares Euro Dividend UCITS ETF EUR Dist|Broad Market / Other|Broad Market / Other|27.45|4.3|7.19|9.3|4|EUR
+BS28.DE|Invesco BlltShs 2028 USD Crp Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|4.92|4.3|29.76|9.3|4|EUR
+EXSG.DE|iShares EURO STOXX Select Dividend 30 UCITS (DE) EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|24.63|4.24|5.86|9.24|4|EUR
+BS27.DE|Invesco BlltShs 2027 USD Crp Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|4.99|4.16|27.44|9.16|4|EUR
+DXSA.DE|Xtrackers Euro Stoxx Quality Dividend UCITS ETF 1D|Broad Market / Other|Broad Market / Other|32.1|4.15|6.58|9.15|4|EUR
+SPYV.DE|State Street SPDR S&P Emerging Markets Dividend Aristocrats UCITS ETF|Broad Market / Other|Broad Market / Other|15.35|4.12|6.92|9.12|2|EUR
 BS26.DE|Invesco BlltShs 2026 USD Crp Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|4.94|4.11|72.16|9.11|4|EUR
+CEBX.DE|iShares US Aggregate Bond UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|4.67|4.11|23.97|9.11|2|EUR
+CEBW.DE|iShares US Mortgage Backed Securities UCITS EUR Hedged (Dist) ETF|Broad Market / Other|Broad Market / Other|4.74|4.1|16.77|9.1|2|EUR
+IS06.DE|iShares   Corp Bond BBB-BB UCITS ETF EUR (Dist)|Fixed Income|Bonds|4.75|4.08|24.47|9.08|4|EUR
+QYLE.DE|Global X Nasdaq 100 Covered Call UCITS ETF|Information Technology|Technology Hardware & Software|14.81|11.51|-2.44|9.07|12|EUR
+EXV1.DE|iShares STOXX Europe 600 Banks UCITS (DE) ETF|Financials|Banks & Financial Services|38.21|3.95|14.55|8.95|4|EUR
+SYBG.DE|State Street SPDR Bloomberg UK Gilt UCITS ETF|Fixed Income|Bonds|50.17|3.88|19.16|8.88|2|EUR
+DFOB.DE|Amundi Euro Government Bond 25+Y UCITS Dist ETF|Fixed Income|Bonds|113.67|3.86|39.99|8.86|1|EUR
+IS05.DE|iShares EUR Govt Bond 20yr Target Duration UCITS EUR (Dist) ETF|Fixed Income|Bonds|2.87|4.16|4.7|8.86|2|EUR
+36B7.DE|iShares Global Corp Bond UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|4.03|4.46|4.39|8.85|2|EUR
+EHBD.DE|Invesco Euro Corporate Hybrid Bond UCITS Dist ETF|Fixed Income|Bonds|38.0|3.8|9.72|8.8|4|EUR
+VAGE.DE|Vanguard Global Aggregate Bond UCITS EUR Hedged Distributing ETF|Fixed Income|Bonds|19.8|3.8|7.08|8.8|12|EUR
+EXX1.DE|iShares EURO STOXX Banks 30-15 UCITS (DE) EUR (Dist) ETF|Financials|Banks & Financial Services|28.1|3.79|20.42|8.79|3|EUR
+LGGE.DE|L&G Eur X-UK Qual Div Eur Dist|Broad Market / Other|Broad Market / Other|18.75|3.79|16.44|8.79|4|EUR
+DBXI.DE|Xtrackers FTSE MIB UCITS 1D ETF|Broad Market / Other|Broad Market / Other|51.13|3.77|12.5|8.77|2|EUR
+SPP3.DE|StSt SPDR BBG 3-7 Y U.S. Treas Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|25.77|3.71|7.34|8.71|2|EUR
+SYBM.DE|StSt SPDR BBG Em Mkts Local Bond UCITS ETF Dist|Fixed Income|Bonds|52.41|5.08|3.6|8.68|2|EUR
+UIME.DE|UBS MSCI EMU Value UCITS ETF EUR dis|Broad Market / Other|Broad Market / Other|65.88|3.65|24.65|8.65|2|EUR
+SYBV.DE|State Street SPDR Bloomberg 10+ Year Euro Government Bond UCITS ETF|Fixed Income|Bonds|21.35|3.65|5.7|8.65|2|EUR
+34GI.DE|iShares iBonds Dec 2034 Term Corp UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|4.8|3.63|273.52|8.63|4|EUR
+GSXG.DE|Goldman Sachs Global Green Bond UCITS - Class EUR-Hedged (dist) ETF|Fixed Income|Bonds|47.63|3.62|39.0|8.62|2|EUR
+SYB5.DE|State Street SPDR Bloomberg 1-5 Year Gilt UCITS ETF|Fixed Income|Bonds|58.32|3.6|15.91|8.6|2|EUR
+LDCE.DE|PIMCO Advantage Euro Low Duration Corporate Bond UCITS - EUR Income ETF|Fixed Income|Bonds|98.98|3.59|13.31|8.59|4|EUR
+TCBT.DE|VanEck iBoxx EUR Corporates UCITS ETF|Broad Market / Other|Broad Market / Other|16.52|3.57|19.96|8.57|4|EUR
+33GI.DE|iShares iBonds Dec 2033 Term Corp UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|4.81|3.56|270.19|8.56|4|EUR
+LGGM.DE|L&G Em Quality Div USD Dist|Broad Market / Other|Broad Market / Other|11.86|3.54|9.29|8.54|4|EUR
+SYBT.DE|StSt SPDR Bloomberg U.S. Treas Bond UCITS ETF Dist|Fixed Income|Bonds|89.13|3.53|7.81|8.53|2|EUR
+ASWN.DE|Infrastructure Capital Prfrd Inc UCITS ETF USD Dis|Utilities|Utilities|15.95|8.48||8.48|11|EUR
+FLXD.DE|Franklin European Quality Dividend UCITS ETF|Broad Market / Other|Broad Market / Other|38.92|3.47|5.56|8.47|4|EUR
+SYBL.DE|State Street SPDR Bloomberg 15+ Year Gilt UCITS ETF|Fixed Income|Bonds|40.49|5.02|3.44|8.46|2|EUR
+SPYW.DE|State Street SPDR S&P Euro Dividend Aristocrats UCITS ETF|Broad Market / Other|Broad Market / Other|32.41|3.45|13.27|8.45|2|EUR
+IQQS.DE|iShares EURO STOXX Small UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|53.72|3.44|29.27|8.44|4|EUR
+SPP7.DE|StSt SPDR BBG 7-10 Y U.S. Treas Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|23.4|3.93|4.51|8.44|2|EUR
+SPYG.DE|State Street SPDR S&P UK Dividend Aristocrats UCITS ETF|Broad Market / Other|Broad Market / Other|16.61|3.42|14.34|8.42|2|EUR
+FRC3.DE|UBS CoreBBG Euro Inflation Linked Bond 1-10 UCITS EUR dis ETF|Fixed Income|Bonds|14.27|3.38|32.71|8.38|2|EUR
+SPFE.DE|StSt SPDR BBG Gl Aggrt Bd EUR Hdg UCITS ETF Dist|Broad Market / Other|Broad Market / Other|25.25|3.37|7.63|8.37|2|EUR
+ZPD3.DE|State Street SPDR S&P Global Dividend Aristocrats Screened UCITS ETF|Broad Market / Other|Broad Market / Other|22.35|3.33|5.39|8.33|4|EUR
+UEF6.DE|UBS BBG Euro Area Liq Crp 1-5 UCITS ETF EUR dis|Broad Market / Other|Broad Market / Other|13.0|3.32|13.35|8.32|2|EUR
+LGWS.DE|Amundi MSCI EMU Value Factor UCITS ETF Dist|Broad Market / Other|Broad Market / Other|191.58|3.31|8.25|8.31|1|EUR
+31IG.DE|iShares iBonds Dec 2031 Term Corp UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|4.91|3.31|269.87|8.31|4|EUR
+IBCS.DE|iShares   Corp Bond Large Cap UCITS ETF EUR Dist|Fixed Income|Bonds|121.31|3.29|7.88|8.29|4|EUR
+EXSE.DE|iShares STOXX Europe Small 200 UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|41.16|3.25|27.75|8.25|4|EUR
+IBB1.DE|iShares USD Treasury Bond 7-10yr UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|3.69|4.56|3.67|8.23|2|EUR
+FGEU.DE|Fidelity Global Quality Income UCITS - EUR hedged Inc ETF|Broad Market / Other|Broad Market / Other|9.68|3.21|30.05|8.21|7|EUR
+BE29.DE|Invesco BulletShares 2029 EUR Corporate Bond UCITS - Dist ETF|Fixed Income|Bonds|5.07|3.2|44.67|8.2|4|EUR
+BD30.DE|Invesco BulletShares 2030 EUR Corporate Bond UCITS - Dist ETF|Fixed Income|Bonds|5.01|3.18|42.73|8.18|4|EUR
+CHSC.DE|UBS MSCI United Kingdom UCITS ETF hEUR dis|Broad Market / Other|Broad Market / Other|3.17|3.17|29.14|8.17|2|EUR
 EGVD.DE|Invesco EUR Gv and Rltd Grn Bd Wghtd UCITS ETF Dis|Broad Market / Other|Broad Market / Other|4.84|3.12|14.25|8.12|4|EUR
+SYBZ.DE|StSt SPDR BBG Global Aggregate Bond UCITS ETF Dis|Fixed Income|Bonds|23.22|3.11|5.35|8.11|2|EUR
+30IG.DE|iShares iBonds Dec 2030 Term Corp UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|5.03|3.1|26.69|8.1|4|EUR
+EUNT.DE|iShares   Corp Bond 1-5 yr UCITS ETF EUR (Dist)|Fixed Income|Bonds|106.18|3.08|9.96|8.08|2|EUR
+XZDZ.DE|Xtrackers MSCI EMU High Dividend Yield ESG UCITS ETF|Broad Market / Other|Broad Market / Other|42.53|3.08|9.56|8.08|4|EUR
+UIMA.DE|UBS Core MSCI Europe UCITS ETF EUR dis|Broad Market / Other|Broad Market / Other|109.04|3.08|23.03|8.08|2|EUR
+EXH5.DE|iShares STOXX Europe 600 Insurance UCITS (DE) ETF|Financials|Banks & Financial Services|60.45|3.08|12.89|8.08|4|EUR
+EUNW.DE|iShares   High Yield Corp Bond UCITS ETF EUR D|Fixed Income|Bonds|88.21|6.67|1.41|8.08|4|EUR
+XDEP.DE|Xtrackers iBoxx EUR Corp Bd Yld Plus UCITS ETF 1D|Broad Market / Other|Broad Market / Other|14.9|3.08|15.27|8.08|2|EUR
+UIMC.DE|UBS BBG MSCI Euro Area Liquid Corp Sustainable UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|12.75|3.52|4.54|8.06|2|EUR
+DXPJ.DE|Xtrackers MSCI Pacific ex Japan UCITS ETF|Broad Market / Other|Broad Market / Other|10.45|3.05|93.96|8.05|2|EUR
+UBUM.DE|UBS S&P Dividend Aristocrats ESG Elite UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|12.13|3.04|18.74|8.04|2|EUR
+IQQP.DE|iShares European Property Yield UCITS ETF EUR D|Real Estate|Real Estate|29.16|3.03|5.57|8.03|4|EUR
+MDBU.DE|UBS Sustainable Dev Bank Bonds UCITS ETF USD dis|Financials|Banks & Financial Services|10.03|3.01|18.66|8.01|2|EUR
+XZDE.DE|Xtrackers MSCI Europe High Dividend Yield ESG UCITS ETF|Broad Market / Other|Broad Market / Other|43.01|2.99|6.61|7.99|4|EUR
+GRON.DE|iShares EUR Green Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|3.83|3.03|4.96|7.99|2|EUR
+UET5.DE|UBS EURO STOXX 50 ESG UCITS ETF EUR dis|Broad Market / Other|Broad Market / Other|22.94|2.95|9.66|7.95|2|EUR
+EUNR.DE|iShares   Corp Bond ex-Financials UCITS ETF EUR D|Financials|Banks & Financial Services|107.22|2.94|12.77|7.94|2|EUR
+FGEQ.DE|Fidelity Global Quality Income UCITS Inc-USD ETF|Broad Market / Other|Broad Market / Other|10.64|2.94|27.56|7.94|7|EUR
+29GI.DE|iShares iBonds Dec 2029 Term Corp UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|5.06|2.93|24.83|7.93|4|EUR
+GASF.DE|Goldman Sachs Access China Gv Bd UCITS ETF USD Dis|Broad Market / Other|Broad Market / Other|55.28|2.92|15.79|7.92|2|EUR
+IS0M.DE|iShares Italy Govt Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|145.24|3.05|4.85|7.91|2|EUR
+BE28.DE|Invesco BulletShares 2028 EUR Corporate Bond UCITS - Dist ETF|Fixed Income|Bonds|5.22|2.86|37.6|7.86|4|EUR
+SECD.DE|iShares EUR Govt Bond Climate UCITS EUR (Dist) ETF|Fixed Income|Bonds|3.94|2.85|7.98|7.85|2|EUR
+BE27.DE|Invesco BulletShares 2027 EUR Corporate Bond UCITS - Dist ETF|Fixed Income|Bonds|5.34|2.84|37.57|7.84|4|EUR
+IS0Z.DE|iShares Global AAA-AA Govt Bd UCITS ETF USD D|Broad Market / Other|Broad Market / Other|69.36|2.83|8.86|7.83|2|EUR
+ZPRI.DE|StSt SPDR Mstar Mlt-Asst Gl Infra UCITS ETF Dist|Broad Market / Other|Broad Market / Other|35.39|2.81|6.14|7.81|2|EUR
+AE5A.DE|Amundi Core MSCI Emerging Markets Swap UCITS Dist ETF|Broad Market / Other|Broad Market / Other|60.18|2.78|5.16|7.78|1|EUR
+EXXV.DE|iShares Dow Jones Eurozone Sustainability Screened UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|22.85|2.78|17.27|7.78|3|EUR
+LYX4.DE|Amundi STOXX Europe 600 Basic Materials UCITS Dist ETF|Materials|Materials|278.65|2.77|18.23|7.77|1|EUR
+UEFI.DE|UBS Core BBG US Treasury 7-10 UCITS USD dis ETF|Fixed Income|Bonds|35.71|2.76|6.41|7.76|2|EUR
+QDVX.DE|Ishrs Europe Quality Adv Div Eur Dist|Broad Market / Other|Broad Market / Other|7.65|2.75|5.81|7.75|4|EUR
+EXH9.DE|iShares STOXX Europe 600 Utilities UCITS (DE) ETF|Utilities|Utilities|60.95|2.74|14.63|7.74|4|EUR
+EUNS.DE|iShares   CpBd exFin 1-5Yr ESG SRI UCITS ETF EURD|Broad Market / Other|Broad Market / Other|105.47|2.73|15.26|7.73|2|EUR
+IS3B.DE|iShares EUR Corp Bond Financials UCITS EUR (Dist) ETF|Financials|Banks & Financial Services|99.13|3.3|4.42|7.72|2|EUR
+PR1R.DE|Amundi Prime Euro Government Bond UCITS Dist ETF|Fixed Income|Bonds|16.26|2.71|10.55|7.71|1|EUR
+IS0P.DE|iShares Spain Govt Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|146.55|2.71|15.32|7.71|2|EUR
+JAGG.DE|JPM Glbl Aggrgte Bd Active UCITS ETF - USD (dist)|Broad Market / Other|Broad Market / Other|9.26|2.7|27.38|7.7|2|EUR
+AH50.DE|Xtrackers Harvest CSI A500 UCITS 1D ETF|Broad Market / Other|Broad Market / Other|27.27|2.69|12.07|7.69|3|EUR
+IS3C.DE|iShares J.P. Morgan $ EM Bond EUR Hgd UCITS ETF D|Fixed Income|Bonds|63.22|6.1|1.59|7.69|12|EUR
+EXV6.DE|iShares STOXX Europe 600 Basic Resources UCITS (DE) ETF|Materials|Materials|71.14|2.68|6.47|7.68|3|EUR
+10AK.DE|Amundi Core Global Government Bond UCITS Dist ETF|Fixed Income|Bonds|43.94|2.66|10.4|7.66|1|EUR
+V3ET.DE|VanEck European Equal Weight Screened UCITS ETF|Broad Market / Other|Broad Market / Other|97.5|2.66|12.4|7.66|4|EUR
+EUNH.DE|iShares Core   Govt Bond UCITS ETF EUR D|Fixed Income|Bonds|106.35|2.66|19.1|7.66|2|EUR
+D5BE.DE|Xtrackers II US Treasuries 1-3 UCITS ETF|Broad Market / Other|Broad Market / Other|158.07|2.65|8.48|7.65|2|EUR
+SLMB.DE|iShares MSCI EMU Screened UCITS ETF EUR Dist|Broad Market / Other|Broad Market / Other|9.17|2.65|7.05|7.65|2|EUR
+XZEP.DE|Xtrackers MSCI Europe ESG UCITS ETF|Broad Market / Other|Broad Market / Other|606.7|2.62|735.46|7.62|2|EUR
+EUN4.DE|iShares   Aggregate Bond ESG SRI UCITS ETF EUR D|Fixed Income|Bonds|105.21|2.61|13.84|7.61|2|EUR
+DFOP.DE|Amundi STOXX Europe 600 Consumer Staples UCITS Dist ETF|Consumer Staples|Consumer Staples|143.08|2.6|25.28|7.6|1|EUR
+9E0E.DE|Amundi Euro Aggregate Bond ESG UCITS DR - EUR (D) ETF|Fixed Income|Bonds|43.21|2.59|16.16|7.59|1|EUR
+CGB.DE|Xtrackers II Harvest China Government Bond UCITS 1D ETF|Fixed Income|Bonds|22.11|2.58|8.21|7.58|3|EUR
+SYBB.DE|State Street SPDR Bloomberg Euro Government Bond UCITS ETF|Fixed Income|Bonds|54.55|2.58|30.03|7.58|2|EUR
+EMNU.DE|iShares MSCI Europe ESG Enhanced UCITS ETF EUR Dis|Broad Market / Other|Broad Market / Other|8.46|2.54|5.36|7.54|2|EUR
 EUN8.DE|iShares   Govt Bond 10-15yr UCITS ETF EUR (Dist)|Fixed Income|Bonds|140.26|3.49|4.06|7.54|2|EUR
+28IY.DE|iShares iBonds Dec 2028 Term Italy Govt Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|5.07|2.53|16.27|7.53|4|EUR
+EXI5.DE|iShares STOXX Europe 600 Real Estate UCITS (DE) ETF|Real Estate|Real Estate|14.2|2.53|20.87|7.53|4|EUR
+LMVF.DE|Amundi Core MSCI EMU UCITS ETF Dist|Broad Market / Other|Broad Market / Other|81.93|2.53|8.76|7.53|1|EUR
+XMVE.DE|Xtrackers MSCI EMU Screened UCITS - 1D ETF|Broad Market / Other|Broad Market / Other|39.81|2.51|5.47|7.51|2|EUR
+TGBT.DE|VanEck iBoxx EUR Sovereign Diversifi 1-10|Fixed Income|Bonds|11.96|2.51|46.39|7.51|3|EUR
+LYMH.DE|Amundi MSCI Greece UCITS ETF Dist|Broad Market / Other|Broad Market / Other|2.79|2.51|8.01|7.51|1|EUR
+S6X0.DE|Invesco EURO STOXX 50 UCITS Dist ETF|Broad Market / Other|Broad Market / Other|60.82|2.89|4.62|7.5|2|EUR
+SLMD.DE|iShares MSCI Europe ESG Screened UCITS ETF EUR Dis|Broad Market / Other|Broad Market / Other|9.17|2.5|5.54|7.5|2|EUR
+XDDX.DE|Xtrackers DAX ESG Screened UCITS ETF|Broad Market / Other|Broad Market / Other|167.14|2.5|8.97|7.5|1|EUR
+STXH.DE|Amundi Core Stoxx Europe 600 UCITS EUR Hedged Dist ETF|Broad Market / Other|Broad Market / Other|167.4|2.5|16.26|7.5|1|EUR
+SYBA.DE|State Street SPDR Bloomberg Euro Aggregate Bond UCITS ETF|Fixed Income|Bonds|53.15|2.5|17.62|7.5|2|EUR
+EXSA.DE|iShares STOXX Europe 600 UCITS (DE) EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|65.55|2.49|8.26|7.49|4|EUR
+COVR.DE|PIMCO Advantage Covered Bond UCITS - EUR Income ETF|Fixed Income|Bonds|103.43|2.49|21.12|7.49|1|EUR
+EXSI.DE|iShares EURO STOXX UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|67.09|2.49|9.75|7.49|4|EUR
+UIM4.DE|UBS Core MSCI EMU UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|215.0|2.48|10.6|7.48|2|EUR
+PR1Z.DE|Amundi Prime Eurozone UCITS ETF DR D|Broad Market / Other|Broad Market / Other|39.1|2.48|9.43|7.48|1|EUR
+X03C.DE|Xtrackers II Eurozone Government Bond 3-5 UCITS 1D ETF|Fixed Income|Bonds|182.15|2.48|51.62|7.48|2|EUR
+EXSC.DE|iShares STOXX Europe Large 200 UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|68.15|2.46|8.21|7.46|4|EUR
+ECTD.DE|iShares MSCI Europe Climate Transition Aware UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|5.99|2.46|114.96|7.46|2|EUR
+IQQD.DE|iShares UK Dividend UCITS ETF GBP (Dist)|Broad Market / Other|Broad Market / Other|12.26|4.41|3.05|7.46|4|EUR
+PR1E.DE|Amundi Prime Europe - UCITS ETF DR (D)|Broad Market / Other|Broad Market / Other|37.37|2.46|6.57|7.46|1|EUR
+XD5E.DE|Xtrackers MSCI EMU UCITS 1D ETF|Broad Market / Other|Broad Market / Other|68.74|2.44|7.06|7.44|2|EUR
+IQQY.DE|iShares Core MSCI Europe UCITS ETF EUR Dist|Broad Market / Other|Broad Market / Other|41.24|2.44|5.42|7.44|4|EUR
+X03F.DE|Xtrackers II Eurozone Government Bond UCITS 1D ETF|Fixed Income|Bonds|165.74|2.44|7.45|7.44|2|EUR
+AK8F.DE|Amundi DJ Switzerland Titans 30 UCITS Dist ETF|Broad Market / Other|Broad Market / Other|10.28|2.43|66.67|7.43|2|EUR
+JRED.DE|JPM Europe Rsrch Enh Idx Eqty Actv UCITS ETF EUR D|Broad Market / Other|Broad Market / Other|52.45|2.42|10.11|7.42|4|EUR
+UIMD.DE|UBS MSCI Pacific ex Japan UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|48.65|2.98|4.44|7.41|2|EUR
+IS0X.DE|iShares Global Corp Bond UCITS ETF USD Dist|Fixed Income|Bonds|79.74|4.22|3.2|7.41|2|EUR
+MCTD.DE|iShares MSCI EMU Climate Transition Aware UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|6.38|2.41|133.54|7.41|2|EUR
+RQFI.DE|Xtrackers Harvest CSI300 UCITS 1D ETF|Broad Market / Other|Broad Market / Other|10.89|2.39|35.35|7.39|3|EUR
+CEUE.DE|Amundi MSCI Europe ESG Broad Transition UCITS DR - EUR (D) ETF|Broad Market / Other|Broad Market / Other|15.11|2.38|7.76|7.38|1|EUR
+EXV7.DE|iShares STOXX Europe 600 Chemicals UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|136.7|2.36|15.68|7.36|4|EUR
+OIGS.DE|Amundi STOXX Europe 600 Energy Screened UCITS Dist ETF|Energy|Energy|150.04|2.66|4.7|7.36|1|EUR
+AE5B.DE|Amundi MSCI Europe Action UCITS Dist ETF|Broad Market / Other|Broad Market / Other|137.34|2.36|5.34|7.36|1|EUR
+UEFD.DE|UBS MSCI EMU Small Cap UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|154.34|2.35|6.86|7.35|1|EUR
+RIZD.DE|Rize Global Sustainable Infrastructure UCITS USD acc ETF|Utilities|Utilities|5.91|2.33|15.14|7.33|2|EUR
+FJPI.DE|Fidelity Japan Eq Research Enh UCITS ETF Inc JPY|Broad Market / Other|Broad Market / Other|4.86|2.31|31.58|7.31|3|EUR
+JRZD.DE|JPM Eurozone Research Enhanced Index Equity Active UCITS EUR (dist) ETF|Broad Market / Other|Broad Market / Other|40.47|2.29|6.06|7.29|4|EUR
+IQQL.DE|iShares Listed Private Equity UCITS ETF USD D|Broad Market / Other|Broad Market / Other|28.3|3.91|3.38|7.29|2|EUR
+UIMZ.DE|UBS Factor MSCI EMU Prime Value Screened UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|27.48|2.26|8.0|7.26|2|EUR
+IUS6.DE|iShares EUR Covered Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|139.84|2.26|21.39|7.26|2|EUR
+ICFP.DE|Invesco MSCI Europe Cath Principles UCITS ETF Dis|Broad Market / Other|Broad Market / Other|71.61|2.26|10.04|7.26|4|EUR
+UETC.DE|UBS MSCI China Universal UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|9.24|2.26|70.17|7.26|2|EUR
+XEZB.DE|Xtrackers II Eurozone Government Bond ESG Tilted UCITS ETF|Fixed Income|Bonds|39.6|2.25|8.55|7.25|2|EUR
+UDIV.DE|Global X Superdividend UCITS ETF USD Dist|Broad Market / Other|Broad Market / Other|7.96|10.67|-3.48|7.2|12|EUR
+OM3Y.DE|iShares MSCI EM IMI ESG Screened UCITS ETF USD D|Broad Market / Other|Broad Market / Other|7.28|2.18|11.31|7.18|2|EUR
+JSRI.DE|BNP Paribas Easy MSCI Japan SRI PAB UCITS ETF|Broad Market / Other|Broad Market / Other|25.97|2.16|18.32|7.16|1|EUR
+EXW3.DE|iShares STOXX Europe 600 Top 20 UCITS ETF (DE)|Broad Market / Other|Broad Market / Other|55.08|2.13|6.26|7.13|4|EUR
+XUEK.DE|Xtrackers S&P Europe ex UK UCITS ETF 1D|Broad Market / Other|Broad Market / Other|91.24|2.35|4.78|7.13|4|EUR
+FLXX.DE|Franklin Global Quality Dividend UCITS ETF|Broad Market / Other|Broad Market / Other|42.21|2.11|5.13|7.11|4|EUR
+EXW1.DE|iShares Core EURO STOXX 50 UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|63.69|2.41|4.67|7.08|4|EUR
+V3PL.DE|Vanguard ESG DevAsiaPacific AC UCITS ETF Dis|Broad Market / Other|Broad Market / Other|8.52|2.07|12.58|7.07|4|EUR
+IQQU.DE|iShares MSCI Europe ex-UK UCITS ETF EUR (Dist)|Broad Market / Other|Broad Market / Other|56.56|2.07|6.65|7.07|4|EUR
+SPPD.DE|State Street SPDR S&P U.S. Dividend Aristocrats UCITS ETF|Broad Market / Other|Broad Market / Other|9.43|2.05|8.62|7.05|4|EUR
+CBUE.DE|iShares USD Treasury Bond 3-7yr UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|4.02|4.09|2.95|7.04|2|EUR
+WTEQ.DE|WisdomTree Global Quality Div Growth UCITS ETF USD|Broad Market / Other|Broad Market / Other|38.11|2.03|22.09|7.03|7|EUR
+EXH3.DE|iShares STOXX Europe 600 Food & Beverage UCITS (DE) ETF|Consumer Staples|Consumer Staples|70.42|2.12|4.89|7.01|4|EUR
+LCUK.DE|Amundi UK Equity All Cap UCITS ETF - Dist|Broad Market / Other|Broad Market / Other|18.28|3.01|3.95|6.96|1|EUR
+IQQE.DE|iShares MSCI EM UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|54.18|1.96|10.36|6.96|4|EUR
+SYBD.DE|StSt SPDR BBG 0-3 Year Euro Corp Bd UCITS ETF Dis|Broad Market / Other|Broad Market / Other|29.84|2.85|4.07|6.92|2|EUR
+EXV8.DE|iShares STOXX Europe 600 Construction & Materials UCITS (DE) ETF|Materials|Materials|89.02|1.92|18.4|6.92|3|EUR
+EXH2.DE|iShares STOXX Europe 600 Financial Services UCITS (DE) ETF|Financials|Banks & Financial Services|98.21|1.92|23.31|6.92|4|EUR
+EGV5.DE|Amundi Euro Government Bond 3-5Y UCITS Dist ETF|Fixed Income|Bonds|128.49|1.91|9.54|6.91|1|EUR
+SPYD.DE|StSt SPDR S&P U.S. Div Aristocrats UCITS ETF Dist|Broad Market / Other|Broad Market / Other|83.34|1.91|7.59|6.91|4|EUR
+EXHE.DE|iShares Pfandbriefe UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|95.19|1.9|18.53|6.9|4|EUR
+AEMD.DE|Amundi Core MSCI Emerging Markets UCITS EUR Dist ETF|Broad Market / Other|Broad Market / Other|69.24|1.89|5.36|6.89|1|EUR
+WELY.DE|Amundi S&P World Financials Screened UCITS Dist ETF|Financials|Banks & Financial Services|19.27|1.86|25.14|6.86|1|EUR
+EVSD.DE|Global X European Superdividend UCITS EUR Distribution ETF|Broad Market / Other|Broad Market / Other|20.94|6.86||6.86|12|EUR
 D5BB.DE|Xtrackers II Germany Government Bond UCITS 1D ETF|Fixed Income|Bonds|163.76|1.85|14.01|6.85|2|EUR
+AK8E.DE|Amundi SDAX UCITS Dist ETF|Broad Market / Other|Broad Market / Other|10.29|1.85|64.75|6.85|2|EUR
+UEF5.DE|UBS MSCI EM Socially Responsible UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|18.91|1.84|23.93|6.84|2|EUR
+6PSC.DE|Invesco RAFI Europe Fundamental Value UCITS ETF D|Broad Market / Other|Broad Market / Other|16.6|2.75|4.09|6.84|4|EUR
+X03B.DE|Xtrackers II Eurozone Government Bond 1-3 UCITS 1D ETF|Fixed Income|Bonds|158.28|1.79|34.97|6.79|2|EUR
+IS0L.DE|iShares Germany Govt Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|115.21|2.47|4.3|6.77|2|EUR
+JGPD.DE|JPM Global Equity Premium Income Active UCITS EUR Dist ETF|Broad Market / Other|Broad Market / Other|24.34|6.77||6.77|12|EUR
+UIMI.DE|UBS Core MSCI EM UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|138.48|1.76|6.86|6.76|2|EUR
+IS3J.DE|iShares $ Short Dur Corp Bd UCITS ETF USD Dist|Broad Market / Other|Broad Market / Other|92.59|4.22|2.55|6.76|4|EUR
+QDVP.DE|iShares US Mortgage Backed Sec UCITS ETF USD D|Broad Market / Other|Broad Market / Other|3.78|3.79|2.94|6.73|2|EUR
+PR1J.DE|Amundi Prime Japan UCITS DR (D) ETF|Broad Market / Other|Broad Market / Other|38.38|1.72|10.63|6.72|1|EUR
+SEAA.DE|UBS J.P. Morgan USD EM Diversified Bond 1-5 UCITS USD dis ETF|Fixed Income|Bonds|10.18|5.16|1.55|6.72|2|EUR
+IBCM.DE|iShares   Govt Bond 7-10yr UCITS ETF EUR (Dist)|Fixed Income|Bonds|177.73|3.11|3.59|6.7|2|EUR
+WTER.DE|WisdomTree New Economy Real Estate UCITS ETF USD|Real Estate|Real Estate|24.38|1.67|8.98|6.67|2|EUR
+UBUR.DE|UBS Factor MSCI USA Low Volatility UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|34.82|1.64|8.12|6.64|2|EUR
+UIMR.DE|UBS MSCI EMU Socially Responsible UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|145.82|1.74|4.88|6.62|2|EUR
+NADA.DE|Amundi Core MSCI Japan UCITS Dist ETF|Broad Market / Other|Broad Market / Other|91.62|1.61|6.35|6.61|1|EUR
+EHDV.DE|Invesco EURO STOXX Hi Div Low Vlty UCITS ETF Dist|Broad Market / Other|Broad Market / Other|36.96|4.07|2.52|6.59|4|EUR
+CEB0.DE|iShares China CNY Bond UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|5.35|1.59|5.91|6.59|2|EUR
+JNHD.DE|Amundi Core MSCI Japan UCITS EUR Hedged Dist ETF|Broad Market / Other|Broad Market / Other|41.22|1.58|11.8|6.58|1|EUR
+TIUP.DE|Amundi US TIPS UCITS ETF Dist|Broad Market / Other|Broad Market / Other|106.96|1.56|32.9|6.56|1|EUR
+EMNJ.DE|iShares MSCI Japan CTB Enh ESG UCITS ETF USD D|Broad Market / Other|Broad Market / Other|8.1|1.54|8.21|6.54|2|EUR
+QDVW.DE|Ishrs World Quality Div Usd Adv Dist|Broad Market / Other|Broad Market / Other|8.92|2.03|4.49|6.52|4|EUR
+UIM5.DE|UBS Core MSCI Japan UCITS JPY dis ETF|Broad Market / Other|Broad Market / Other|70.62|1.51|10.86|6.51|2|EUR
+IQQF.DE|iShares MSCI AC Far East ex-Jpn UCITS ETF USD D|Broad Market / Other|Broad Market / Other|74.46|1.5|11.22|6.5|4|EUR
+36B5.DE|iShares MSCI EM SRI UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|6.19|2.0|4.47|6.47|2|EUR
+EHDL.DE|Invesco FTSE EM High Div Low Vlty UCITS ETF Dist|Broad Market / Other|Broad Market / Other|26.94|4.67|1.81|6.47|4|EUR
+IQQJ.DE|iShares MSCI Japan UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|22.43|1.47|15.73|6.47|2|EUR
+AK8G.DE|Amundi MDAX ESG UCITS ETF|Broad Market / Other|Broad Market / Other|10.35|1.45|73.21|6.45|2|EUR
+EXV4.DE|iShares STOXX Europe 600 Health Care UCITS (DE) ETF|Health Care|Pharmaceuticals & Biotech|129.8|1.42|8.37|6.42|4|EUR
+K0MR.DE|L&G Gerd Kommer Multifactor Equity UCITS ETF|Broad Market / Other|Broad Market / Other|14.68|1.42|7.15|6.42|4|EUR
 D5BC.DE|Xtrackers II Germany Government Bond 1-3 UCITS 1D ETF|Fixed Income|Bonds|138.54|1.41|100.94|6.41|2|EUR
-XMA1.DE|Xtrackers MSCI EM Asia Screened Swap UCITS ETF|Broad Market / Other|Broad Market / Other|25.28|1.28|53.31|6.28|2|EUR
-UCTD.L|iShares MSCI USA Clmt Trans Aware UCITS ETF USD D|Broad Market / Other|Broad Market / Other|5.25|0.81|49.69|5.81|2|USD
+V20D.DE|Vanguard LifeStrategy 20% Equity UCITS ETF EUR Dis|Broad Market / Other|Broad Market / Other|22.01|3.48|2.9|6.38|2|EUR
+VDIV.DE|VanEck Ms Developed Markets Div Lead UCITS ETF|Broad Market / Other|Broad Market / Other|57.16|3.13|3.22|6.35|4|EUR
+XDNY.DE|Xtrackers MSCI Japan Screened UCITS ETF|Broad Market / Other|Broad Market / Other|20.96|1.34|6.21|6.34|2|EUR
+UEFS.DE|UBS BBG USD EM Sovereign UCITS USD dis ETF|Fixed Income|Bonds|8.51|6.3|0.0|6.31|2|EUR
+DXS0.DE|Xtrackers SLI UCITS 1D ETF|Broad Market / Other|Broad Market / Other|277.25|1.3|9.51|6.3|1|EUR
+EXHA.DE|iShares eb.rexx Government Germany UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|122.6|1.3|31.87|6.3|4|EUR
+UBU7.DE|UBS Core MSCI World UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|112.48|1.3|10.72|6.3|2|EUR
+XMA1.DE|Xtrackers MSCI EM Asia Screened Swap UCITS ETF|Broad Market / Other|Broad Market / Other|25.28|1.28|53.04|6.28|2|EUR
+IBCL.DE|iShares Govt Bond 15-30yr UCITS ETF EUR (Dist)|Fixed Income|Bonds|150.34|3.98|2.26|6.24|2|EUR
+ISPA.DE|iShares STOXX Global Select Dividend 100 UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|40.98|3.73|2.49|6.23|4|EUR
+B8TQ.DE|Amundi Global Government Inflation-Linked Bond 1-10Y UCITS EUR Hedged Dist ETF|Fixed Income|Bonds|10.53|1.23|27.48|6.23|1|EUR
+WELG.DE|Amundi S&P World Health Care Screened UCITS Dist ETF|Health Care|Pharmaceuticals & Biotech|13.46|1.21|26.6|6.21|1|EUR
+IQQQ.DE|iShares Global Water UCITS ETF USD (Dist)|Materials|Materials|70.67|1.19|14.44|6.19|2|EUR
+V3AL.DE|Vanguard ESG Global All Cap UCITS ETF (USD) Dist|Broad Market / Other|Broad Market / Other|7.27|1.18|7.52|6.18|4|EUR
+LYY4.DE|Amundi Japan TOPIX II UCITS ETF EUR Dist|Broad Market / Other|Broad Market / Other|227.28|1.17|48.55|6.17|1|EUR
+V50D.DE|Amundi Core EURO STOXX 50 UCITS ETF EUR Dist|Broad Market / Other|Broad Market / Other|100.14|2.35|3.83|6.17|1|EUR
+UBUS.DE|UBS Factor MSCI USA Prime Value Screened UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|40.01|1.13|42.16|6.13|2|EUR
+XUFN.DE|Xtrackers MSCI USA Financials UCITS 1D ETF|Financials|Banks & Financial Services|38.69|1.11|8.05|6.11|2|EUR
+CBUF.DE|iShares MSCI Wld Hlth Care Sec Adv UCITS ETF USD D|Broad Market / Other|Broad Market / Other|8.32|1.11|17.55|6.11|2|EUR
+V40D.DE|Vanguard LifeStrategy 40% Equity UCITS ETF EUR Dis|Broad Market / Other|Broad Market / Other|26.94|2.88|3.23|6.1|2|EUR
+XDJP.DE|Xtrackers Nikkei 225 UCITS ETF 1D|Broad Market / Other|Broad Market / Other|36.85|1.06|6.77|6.06|2|EUR
+IUSM.DE|iShares $ Treasury Bd 7-10y UCITS ETF USD Dist|Fixed Income|Bonds|154.9|4.21|1.84|6.05|2|EUR
+EUNX.DE|iShares US Aggregate Bond UCITS ETF USD (Dist)|Fixed Income|Bonds|85.02|3.82|2.22|6.04|2|EUR
+EXIC.DE|iShares Core DAX UCITS (DE) EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|7.47|1.71|4.31|6.02|2|EUR
+FTWD.DE|Invesco FTSE All World UCITS ETF Dist|Broad Market / Other|Broad Market / Other|8.11|1.29|4.73|6.02|4|EUR
+UBUD.DE|UBS Solactive Global Pure Gold Miners UCITS USD dis ETF|Materials|Materials|42.94|1.02|95.7|6.02|2|EUR
+JRGD.DE|JPM Global Rsrch Enh Idx Eqty Actv UCITS ETF USD D|Broad Market / Other|Broad Market / Other|57.76|1.01|12.73|6.01|4|EUR
+E15H.DE|Amundi Euro Government Inflation-Linked Bond UCITS Dist ETF|Fixed Income|Bonds|140.32|1.0|10.25|6.0|1|EUR
+IQQG.DE|iShares Euro Total Market Growth Large UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|67.55|1.0|8.43|6.0|3|EUR
+LYM8.DE|Amundi MSCI Water UCITS ETF Dist|Materials|Materials|75.67|0.95|18.82|5.95|1|EUR
+UBU9.DE|UBS Core S&P 500 UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|113.04|0.93|9.22|5.93|2|EUR
+EXX5.DE|iShares Dow Jones U.S. Select Dividend UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|104.36|2.22|3.71|5.93|4|EUR
+UIQL.DE|UBS Core BBG Euro Area Liquid Corp UCITS ETF EURd|Broad Market / Other|Broad Market / Other|10.24|3.6|2.29|5.89|2|EUR
+IQQT.DE|iShares MSCI Taiwan UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|149.7|0.88|5.15|5.88|1|EUR
+QVMP.DE|Invesco S&P 500 QVM UCITS ETF Dist|Broad Market / Other|Broad Market / Other|67.44|0.87|12.15|5.87|4|EUR
+V60D.DE|Vanguard LifeStrategy 60% Equity UCITS ETF EUR Dis|Broad Market / Other|Broad Market / Other|32.88|2.28|3.58|5.85|2|EUR
+UCTD.L|iShares MSCI USA Clmt Trans Aware UCITS ETF USD D|Broad Market / Other|Broad Market / Other|5.23|0.82|49.69|5.82|2|USD
+PDSE.DE|Invesco Preferred Shares UCITS EUR Hgd Dist ETF|Broad Market / Other|Broad Market / Other|10.85|6.49|-0.7|5.79|4|EUR
+GUHY.DE|Goldman Sachs USD HY Bond Active UCITS ETF USD Dis|Fixed Income|Bonds|46.67|5.77||5.77|2|EUR
+EXH7.DE|iShares STOXX Europe 600 Personal & Household Goods UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|95.78|2.61|3.13|5.74|4|EUR
+WEBC.DE|Amundi MSCI North America ESG Broad Transition UCITS Dist ETF|Broad Market / Other|Broad Market / Other|148.74|0.73|8.3|5.73|1|EUR
+SYBC.DE|State Street SPDR Bloomberg Euro Corporate Bond UCITS ETF|Fixed Income|Bonds|52.32|3.33|2.39|5.72|2|EUR
+4UBK.DE|UBS MSCI USA Socially Responsible UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|22.48|0.68|29.71|5.68|2|EUR
+XB4F.DE|Xtrackers II ESG EUR Corporate Bond UCITS 1D ETF|Fixed Income|Bonds|139.97|2.8|2.88|5.68|4|EUR
+SPPX.DE|StSt SPDR BBG 10+ Y U.S. Treas Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|18.44|4.62|1.05|5.67|2|EUR
+36BA.DE|iShares USD Corp Bond ESG UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|3.67|5.19|0.48|5.67|2|EUR
+EXSD.DE|iShares STOXX Europe Mid 200 UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|69.5|2.56|3.1|5.66|4|EUR
+JRUD.DE|JPM US Research Enhanced Index Equity Active UCITS USD (dist) ETF|Broad Market / Other|Broad Market / Other|64.42|0.63|26.09|5.63|1|EUR
+XDGM.DE|Xtrackers MDAX ESG Screened UCITS ETF|Broad Market / Other|Broad Market / Other|23.17|1.8|3.78|5.58|1|EUR
+ZPRC.DE|StSt SPDR FTSE Gl Conv Bond UCITS ETF Dist|Fixed Income|Bonds|60.38|0.57|26.47|5.57|2|EUR
+EXV3.DE|iShares STOXX Europe 600 Technology UCITS (DE) EUR (Dist) EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|94.6|0.51|18.58|5.51|4|EUR
+WELR.DE|Amundi S&P World Communication Services Screened UCITS Dist ETF|Communication Services|Communication Services|20.81|0.49|16.28|5.49|1|EUR
+SP2D.DE|Invesco S&P 500 Equal Weight UCITS ETF Dist|Broad Market / Other|Broad Market / Other|65.21|1.2|4.29|5.48|4|EUR
+JSUD.DE|JPM US RschEnhIdx Eqt SRI PA Atv UCITS ETF USDD|Broad Market / Other|Broad Market / Other|39.28|0.48|32.74|5.48|1|EUR
+JRDC.DE|JPM China A Research Enhanced Index Equity (ESG) UCITS ETF USD (dist)|Broad Market / Other|Broad Market / Other|19.63|1.88|3.6|5.47|4|EUR
+XUCD.DE|Xtrackers MSCI USA Cons Discretionary UCITS ETF 1D|Broad Market / Other|Broad Market / Other|93.37|0.44|8.3|5.44|2|EUR
+UBU3.DE|UBS Core MSCI USA UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|170.45|0.82|4.61|5.43|2|EUR
+JMLP.DE|Alerian Midstream Energy Dividend UCITS ETF Dist|Energy|Energy|20.43|2.67|2.69|5.36|4|EUR
+2B7F.DE|iShares Automation & Robotics UCITS ETF USD D|Information Technology|Technology Hardware & Software|11.66|0.32|9.19|5.32|2|EUR
+IUSZ.DE|iShares Core FTSE 100 UCITS ETF GBP Dist|Broad Market / Other|Broad Market / Other|12.77|2.87|2.46|5.32|4|EUR
+CEMH.DE|iShares $ Short Duration High Yield Corp Bond UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|4.65|5.31||5.31|3|EUR
+IS3K.DE|iShares $ Sht Duration HY Crp Bd UCITS ETF USD D|Broad Market / Other|Broad Market / Other|78.46|6.48|-1.18|5.3|4|EUR
+UIM1.DE|UBS Core EURO STOXX 50 UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|63.78|2.46|2.84|5.3|2|EUR
+IS0Q.DE|iShares J.P. Morgan $ EM Corp Bd UCITS ETF USD D|Broad Market / Other|Broad Market / Other|80.76|5.58|-0.28|5.3|4|EUR
+SPY5.DE|StSt SPDR S&P 500 UCITS ETF Dist|Broad Market / Other|Broad Market / Other|697.86|0.91|4.25|5.16|4|EUR
+SYBU.DE|StSt SPDR BBG U.S. Aggregate Bond UCITS ETF Dist|Fixed Income|Bonds|86.6|3.95|1.17|5.12|2|EUR
+XDN0.DE|Xtrackers MSCI Nordic UCITS 1D ETF|Broad Market / Other|Broad Market / Other|56.33|2.49|2.62|5.11|2|EUR
+FTGG.DE|First Trust Germany AlphaDEX UCITS ETF|Broad Market / Other|Broad Market / Other|35.1|1.67|3.34|5.01|2|EUR
+GAEM.DE|Goldman Sachs Emerging Markets Green and Social Bond Active UCITS ETF EUR Hedged (Dist)|Fixed Income|Bonds|48.79|4.89||4.89|2|EUR
+GIGU.DE|Goldman Sachs USD InvGr Crp Bd Act UCITS ETF USD D|Broad Market / Other|Broad Market / Other|46.47|4.79||4.79|2|EUR
+JEYE.DE|JPM EUR High Yield Bond Active UCITS ETF EUR D|Fixed Income|Bonds|9.85|4.79||4.79|2|EUR
+CHSS.DE|UBS Core US Treasury 10+ d ETF|Fixed Income|Bonds|8.61|4.77||4.77|2|EUR
+IWLE.DE|iShares Core MSCI World UCITS EUR Hedged (Dist) ETF|Broad Market / Other|Broad Market / Other|10.54|1.11|3.62|4.72|4|EUR
+UEEA.DE|iShares MSCI World SRI UCITS ETF EUR Hedged (Dist)|Broad Market / Other|Broad Market / Other|8.27|1.25|3.45|4.7|4|EUR
+SYB4.DE|StSt SPDR BBG 3-5 Year Euro Govt Bd UCITS ETF Dis|Broad Market / Other|Broad Market / Other|28.61|2.43|2.24|4.68|2|EUR
+GXHY.DE|Goldman Sachs EUR HY Bond Active UCITS ETF EUR Dis|Fixed Income|Bonds|49.1|4.63||4.63|2|EUR
+IUSA.DE|iShares Core S&P 500 UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|69.56|0.87|3.76|4.63|4|EUR
+HDLV.DE|Invesco S&P 500 High Div Low Vlty UCITS ETF Dist|Broad Market / Other|Broad Market / Other|36.47|3.34|1.24|4.57|4|EUR
+TRET.DE|VanEck Global Real Estate UCITS ETF|Real Estate|Real Estate|44.45|3.06|1.5|4.56|4|EUR
+TRDE.DE|Invesco US Treasury Bond 7-10 Year UCITS - EUR Hdg Dist ETF|Fixed Income|Bonds|28.78|4.67|-0.16|4.51|4|EUR
+XAT1.DE|Invesco USD AT1 CoCo Bond UCITS - EUR Hdg Dist ETF|Fixed Income|Bonds|15.54|6.42|-1.92|4.5|4|EUR
+DX2G.DE|Xtrackers CAC 40 UCITS 1D ETF|Broad Market / Other|Broad Market / Other|85.67|2.75|1.73|4.48|2|EUR
+TSWE.DE|VanEck World Equal Weight Screened UCITS ETF|Broad Market / Other|Broad Market / Other|43.67|1.76|2.7|4.47|4|EUR
+XSX7.DE|Xtrackers STOXX Europe 600 UCITS ETF|Broad Market / Other|Broad Market / Other|102.76|2.61|1.8|4.42|4|EUR
+EXH8.DE|iShares STOXX Europe 600 Retail UCITS (DE) ETF|Consumer Discretionary|Consumer Discretionary|48.85|2.16|2.25|4.4|4|EUR
+EXH4.DE|iShares STOXX Europe 600 Industrial Goods & Services UCITS (DE) ETF|Industrials|Industrials|118.32|1.19|3.17|4.36|4|EUR
+IBC7.DE|iShares Fallen Angels High Yield Corp Bond UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|4.28|6.06|-1.75|4.32|4|EUR
+EUN9.DE|iShares   Govt Bond 5-7yr UCITS ETF EUR (Dist)|Fixed Income|Bonds|140.17|2.73|1.6|4.32|2|EUR
+CHST.DE|UBS BBG MSCI Gl Liq Crp Sust UCITS ETF hEUR dis|Broad Market / Other|Broad Market / Other|8.84|4.3||4.3|2|EUR
+IQQM.DE|iShares EURO STOXX Mid UCITS ETF EUR (Dist)|Broad Market / Other|Broad Market / Other|91.15|2.56|1.6|4.16|4|EUR
+EUN2.DE|iShares Core EURO STOXX 50 UCITS ETF EUR Dist|Broad Market / Other|Broad Market / Other|64.32|2.41|1.74|4.14|4|EUR
+EXH1.DE|iShares STOXX Europe 600 Oil & Gas UCITS (DE) ETF|Energy|Energy|57.56|2.73|1.38|4.11|4|EUR
+SYBF.DE|State Street SPDR Bloomberg 0-3 Year U.S. Corporate Bond UCITS ETF|Fixed Income|Bonds|46.67|4.04||4.04|2|EUR
+ASHE.DE|BNP PARIBAS EASY II Short Duration Income Opportunities UCITS EUR (H) Dist ETF|Broad Market / Other|Broad Market / Other|9.71|3.98||3.98|12|EUR
+OM3F.DE|iShares   Corp Bond ESG SRI UCITS ETF EUR Dis|Fixed Income|Bonds|4.6|3.33|0.63|3.95|2|EUR
+3SUE.DE|iShares MSCI Wld Cons Stpls Sec Adv UCITS ETF USDD|Broad Market / Other|Broad Market / Other|5.97|2.32|1.62|3.95|2|EUR
+IBC2.DE|iShares USD High Yield Corp Bond UCITS EUR Hedged (Dist) ETF|Fixed Income|Bonds|3.68|6.45|-2.51|3.94|4|EUR
+XUHC.DE|Xtrackers MSCI USA Health Care UCITS ETF 1D|Health Care|Pharmaceuticals & Biotech|68.61|1.01|2.93|3.94|2|EUR
+CHSK.DE|UBS Sustainable Dev Bank Bonds UCITS ETF hEUR dis|Financials|Banks & Financial Services|9.55|3.86||3.86|2|EUR
+SYBN.DE|State Street SPDR Bloomberg 10+ Year U.S. Corporate Bond UCITS ETF|Fixed Income|Bonds|23.3|5.4|-1.6|3.8|2|EUR
+IUSV.DE|Ish Trsry Bond 20 Yr Ucits Hgd Dist|Fixed Income|Bonds|2.55|5.32|-1.55|3.78|2|EUR
+XUTE.DE|Xtrackers II US Treasuries UCITS 2D EUR Hedged ETF|Broad Market / Other|Broad Market / Other|86.5|3.75|-0.1|3.65|4|EUR
+EXV9.DE|iShares STOXX Europe 600 Travel & Leisure UCITS (DE) ETF|Consumer Discretionary|Consumer Discretionary|27.75|1.45|2.13|3.58|4|EUR
+XQUA.DE|Xtrackers ESG USD Emerging Markets Bond Quality Weighted UCITS 1D ETF|Fixed Income|Bonds|9.41|4.46|-0.9|3.57|2|EUR
+SYBW.DE|StSt SPDR BBG 1-3 Y U.S. Treas Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|45.22|3.52||3.52|2|EUR
+IQQC.DE|iShares China Large Cap UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|86.15|2.26|1.24|3.5|4|EUR
+5MVW.DE|iShares MSCI World Energy Sector UCITS ETF USD D|Energy|Energy|9.31|2.44|1.03|3.46|2|EUR
+PSWD.DE|Invesco RAFI All-World Fundamental Val UCITS ETF D|Broad Market / Other|Broad Market / Other|37.18|1.69|1.74|3.43|4|EUR
+WELM.DE|Amundi S&P World Consumer Staples Screened UCITS Dist ETF|Consumer Staples|Consumer Staples|11.58|1.85|1.58|3.43|1|EUR
+IQQ7.DE|iShares US Property Yield UCITS ETF USD (Dist)|Real Estate|Real Estate|30.61|2.79|0.54|3.33|4|EUR
+QDVQ.DE|iShares Fallen Angels HY Corp Bd UCITS ETF USD D|Broad Market / Other|Broad Market / Other|4.72|5.76|-2.42|3.33|4|EUR
+IBCD.DE|iShares $ Corp Bond UCITS ETF USD Dist|Fixed Income|Bonds|89.9|5.03|-1.73|3.3|4|EUR
+FESE.DE|Fidelity ESG USD EM Bond UCITS ETF Inc EURH|Fixed Income|Bonds|4.53|3.28||3.28|2|EUR
+XYPD.DE|Xtrackers II iBoxx Eurozone Government Bond Yield Plus UCITS 1D ETF|Fixed Income|Bonds|139.04|2.66|0.62|3.28|2|EUR
+AYEW.DE|iShares MSCI Wld IT Sector Advanced UCITS ETF USDD|Broad Market / Other|Broad Market / Other|17.33|0.31|2.97|3.27|2|EUR
+2B7J.DE|iShares MSCI World SRI UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|10.61|1.2|2.07|3.27|4|EUR
+CLOD.DE|Invesco EUR AAA CLO UCITS ETF Dist|Broad Market / Other|Broad Market / Other|20.07|3.25||3.25|4|EUR
+EGV1.DE|Amundi STOXX Europe 600 Insurance UCITS Dist ETF|Financials|Banks & Financial Services|120.94|3.24|0.0|3.24|1|EUR
+TRDX.DE|Invesco US Treasury Bond 7-10 Year UCITS ETF Dist|Fixed Income|Bonds|31.91|4.29|-1.12|3.16|4|EUR
+JEBE.DE|JPM EUR IG Corporate Bond Active UCITS ETF EUR D|Fixed Income|Bonds|99.04|3.15||3.15|2|EUR
+JGGE.DE|JPM EUR Aggregate Bond Active UCITS ETF EUR dist|Fixed Income|Bonds|9.67|3.09||3.09|2|EUR
+GIGE.DE|Goldman Sachs EUR InvGr Crp Bd Act UCITS ETF EUR D|Broad Market / Other|Broad Market / Other|49.61|3.09||3.09|2|EUR
+IQSD.DE|Invesco Gl Active ESG Eq UCITS ETF EUR PfHdg Dist|Broad Market / Other|Broad Market / Other|75.52|1.33|1.73|3.06|4|EUR
+36B3.DE|iShares MSCI Europe SRI UCITS ETF EUR (Dist)|Broad Market / Other|Broad Market / Other|8.41|1.94|1.06|3.0|4|EUR
+XGII.DE|Xtrackers II Global Inflation-Linked Bond UCITS 1D EUR Hedged ETF|Fixed Income|Bonds|186.68|1.06|1.8|2.86|4|EUR
+CHSP.DE|UBS J.P. Morgan Global Gov ESG Liquid Bond UCITS hEUR dis ETF|Fixed Income|Bonds|8.58|2.84||2.84|2|EUR
+BJLT.DE|BNPP Easy EUR Corp Bond SRI PAB 7-10Y UCITS ETF D|Fixed Income|Bonds|10.08|2.68||2.68|1|EUR
+FYEI.DE|Fidelity EUR HY Crp Bd Rs Enh PAB UCITS ETFInc EUR|Broad Market / Other|Broad Market / Other|4.76|2.63||2.63|2|EUR
+XB27.DE|Xtrackers II Target Maturity Sept 2027 EUR Corporate Bond UCITS ETF|Fixed Income|Bonds|25.96|2.62|0.0|2.62|4|EUR
+V3GE.DE|Vanguard ESG Global Corporate Bond UCITS EUR Hedged - Dist ETF|Fixed Income|Bonds|3.85|4.54|-1.93|2.6|12|EUR
+JGAD.DE|JPM Global Aggregate Bond Active UCITS - EUR Hedged (dist) ETF|Fixed Income|Bonds|8.24|2.59||2.59|2|EUR
+BBCK.DE|Invesco Global Buyback Achievers UCITS ETF Dist|Broad Market / Other|Broad Market / Other|69.43|1.35|1.21|2.56|4|EUR
+XWD1.DE|Xtrackers MSCI World Swap UCITS 1D ETF|Broad Market / Other|Broad Market / Other|27.26|1.39|1.17|2.55|2|EUR
+IS04.DE|iShares $ Treasury Bond 20+yr UCITS ETF USD D|Fixed Income|Bonds|2.76|4.92|-2.37|2.55|2|EUR
+XUIN.DE|Xtrackers MSCI USA Industrials UCITS 1D ETF|Industrials|Industrials|102.88|0.88|1.64|2.52|2|EUR
+EWSD.DE|Invesco EURO STOXX 50 Equal Weight UCITS Dist ETF|Broad Market / Other|Broad Market / Other|5.56|2.49||2.49|3|EUR
+QDVD.DE|iShares MSCI USA Quality Dividend Advanced UCITS ETF|Broad Market / Other|Broad Market / Other|61.77|1.51|0.98|2.49|4|EUR
+LGWU.DE|Amundi MSCI EMU SmCp ESG Brd Trnstn UCITS ETF D|Broad Market / Other|Broad Market / Other|437.05|2.43||2.43|1|EUR
+EPAZ.DE|Amundi S&P Eurozone Climate Paris Aligned UCITS Dist ETF|Broad Market / Other|Broad Market / Other|26.91|2.42||2.42|1|EUR
+XGVD.DE|Xtrackers II Global Government Bond UCITS 1D EUR Hedged ETF|Fixed Income|Bonds|166.3|2.84|-0.43|2.41|4|EUR
+VCAS.DE|Vanguard EUR Cash UCITS ETF EUR Dist|Broad Market / Other|Broad Market / Other|15.02|2.39||2.39|13|EUR
+VEGE.DE|Vanguard EUR Eurozone Government 1-3 Year Bond UCITS EUR Distributing ETF|Fixed Income|Bonds|4.95|2.38||2.38|12|EUR
+BJLY.DE|BNPPE ESG Enh EUR Crp Bd December 2032 UCITS ETF D|Broad Market / Other|Broad Market / Other|10.21|2.35||2.35|1|EUR
+EUHI.DE|PIMCO Advantage Euro Short-Term High Yield Corporate Bond UCITS - EUR Income ETF|Fixed Income|Bonds|9.07|4.66|-2.31|2.35|12|EUR
+SNA2.DE|iShares $ Treasury Bond UCITS ETF USD Dist|Fixed Income|Bonds|3.9|3.86|-1.52|2.34|2|EUR
+BJLP.DE|BNP Paribas Easy ESG Enhcd EUR Corp Bd UCITS ETF D|Broad Market / Other|Broad Market / Other|10.27|2.34||2.34|1|EUR
+IQQ6.DE|iShares Dvlp Mrkts Prop Yld UCITS ETF USD Dist|Broad Market / Other|Broad Market / Other|23.6|2.85|-0.52|2.33|4|EUR
+XB29.DE|Xtrackers II Target Maturity Sept 2029 EUR Corporate Bond UCITS ETF|Fixed Income|Bonds|25.89|2.32|0.0|2.32|4|EUR
+EXHD.DE|iShares eb.rexx Government Germany 5.5-10.5yr UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|114.25|1.53|0.7|2.23|3|EUR
+GB1D.DE|Invesco Gl HY Corp Bd ESG Cl Trnstn UCITS ETF Dist|Broad Market / Other|Broad Market / Other|5.08|6.57|-4.34|2.22|4|EUR
+SYB3.DE|State Street SPDR Bloomberg 1-3 Year Euro Government Bond UCITS ETF|Fixed Income|Bonds|51.99|2.2||2.2|2|EUR
+IQQW.DE|iShares MSCI World UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|95.21|0.86|1.34|2.2|4|EUR
+H417.DE|HSBC PLUS EM Eq Inc Quant Active UCITS ETF USD Dis|Broad Market / Other|Broad Market / Other|11.05|2.18||2.18|3|EUR
+XIEE.DE|Xtrackers MSCI Europe UCITS 1D ETF|Broad Market / Other|Broad Market / Other|93.9|2.46|-0.28|2.18|4|EUR
+UIM7.DE|UBS MSCI World UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|450.12|0.87|1.31|2.18|2|EUR
+EXU1.DE|Xtrackers MSCI World ex USA UCITS ETF|Broad Market / Other|Broad Market / Other|11.46|2.17||2.17|4|EUR
+BJLZ.DE|BNPPE ESG Enh EUR Crp Bd December 2029 UCITS ETF D|Broad Market / Other|Broad Market / Other|10.4|2.11||2.11|1|EUR
+MWOE.DE|Amundi Core MSCI World UCITS Dist ETF|Broad Market / Other|Broad Market / Other|16.76|1.05|0.96|2.01|1|EUR
+CHSB.DE|UBS S&P USA Div Arist ESG Elite UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|4.41|2.01||2.01|2|EUR
+EU03.DE|iShares Govt Bond 0-3 month UCITS EUR (Dist) ETF|Fixed Income|Bonds|5.03|1.94||1.94|2|EUR
+6PSK.DE|Invesco RAFI Emg Mkts Fundmntal Val UCITS ETF Dist|Broad Market / Other|Broad Market / Other|11.31|2.55|-0.64|1.91|4|EUR
+IQQ4.DE|iShares Asia Property Yield UCITS ETF USD Dist|Real Estate|Real Estate|19.89|3.52|-1.62|1.9|4|EUR
+EXV2.DE|iShares STOXX Europe 600 Telecommunications UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|29.08|2.13|-0.23|1.9|4|EUR
+WEXF.DE|Amundi MSCI World ex USA UCITS Dist ETF|Broad Market / Other|Broad Market / Other|12.3|1.85||1.85|1|EUR
+SPYJ.DE|State Street SPDR Dow Jones Global Real Estate UCITS ETF|Real Estate|Real Estate|35.78|2.35|-0.55|1.8|4|EUR
+SYBK.DE|StSt SPDR BBG U.S. HY Crp Scored UCITS ETF Dist|Broad Market / Other|Broad Market / Other|36.41|6.78|-5.6|1.78|2|EUR
+XB31.DE|Xtrackers II Target Maturity Sept 2031 EUR Corporate Bond UCITS ETF|Fixed Income|Bonds|29.62|1.76|0.0|1.76|4|EUR
+XB33.DE|Xtrackers II Target Maturity Sept 2033 EUR Corporate Bond UCITS ETF|Fixed Income|Bonds|28.25|1.7|0.0|1.7|4|EUR
+EUN5.DE|iShares Core   Corp Bond UCITS ETF EUR D|Fixed Income|Bonds|117.71|3.38|-1.69|1.69|2|EUR
+EXVM.DE|iShares eb.rexx Government Germany 0-1yr UCITS (DE) EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|77.07|0.77|0.91|1.68|3|EUR
+BJLQ.DE|BNP Paribas Easy ESG Enhcd EUR Govt Bd UCITS ETF D|Broad Market / Other|Broad Market / Other|9.76|1.64||1.64|1|EUR
+IQQI.DE|iShares Global Infrastructure UCITS ETF USD (Dist)|Utilities|Utilities|37.04|1.89|-0.28|1.61|4|EUR
+LCVB.DE|Amundi EUR Corporate Bond 0-1Y ESG - UCITS DR (D) ETF|Fixed Income|Bonds|127.32|1.6||1.6|1|EUR
+FAHY.DE|Invesco US High Yield Fallen Angels UCITS ETF Dist|Fixed Income|Bonds|18.68|6.55|-6.15|1.55|4|EUR
+3SUR.DE|iShares MSCI USA SRI UCITS EUR Hedged (Dist) ETF|Broad Market / Other|Broad Market / Other|2119.0|0.97|0.57|1.54|2|EUR
+XUTC.DE|Xtrackers MSCI USA Information Technology UCITS 1D ETF|Information Technology|Technology Hardware & Software|146.08|0.28|1.21|1.49|2|EUR
+XUEN.DE|Xtrackers MSCI USA Energy UCITS 1D ETF|Energy|Energy|61.97|1.8|-0.31|1.49|2|EUR
+IS0R.DE|iShares $ High Yield Corp Bond UCITS ETF USD D|Fixed Income|Bonds|85.16|5.97|-4.52|1.46|4|EUR
+UIMT.DE|UBS MSCI Pacific Socially Responsible UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|92.26|1.32||1.32|2|EUR
+SPSA.DE|State Street SPDR MSCI All Country World Investable Market UCITS ETF|Broad Market / Other|Broad Market / Other|12.67|1.29||1.29|4|EUR
+UIM2.DE|UBS Factor MSCI EMU Quality Screened UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|28.91|1.58|-0.33|1.25|1|EUR
+WDSD.DE|StSt SPDR MSCI World Small Cap UCITS ETF Dist|Broad Market / Other|Broad Market / Other|12.46|1.24||1.24|4|EUR
+XB30.DE|Xtrackers II Target Maturity Sept 2030 EUR Corporate Bond UCITS ETF|Fixed Income|Bonds|35.55|1.24||1.24|4|EUR
+XB28.DE|Xtrackers II Target Maturity Sept 2028 EUR Corporate Bond UCITS ETF|Fixed Income|Bonds|35.91|1.23||1.23|4|EUR
+IS4S.DE|iShares Digital Security UCITS ETF USD (Dist)|Information Technology|Technology Hardware & Software|15.71|0.29|0.92|1.21|2|EUR
+XB34.DE|Xtrackers II Target Maturity Sept 2034 EUR Corporate Bond UCITS ETF|Fixed Income|Bonds|33.98|1.18||1.18|4|EUR
+WEBG.DE|Amundi Prime All Country World UCITS Dist ETF|Broad Market / Other|Broad Market / Other|13.9|1.16||1.16|1|EUR
+XEQL.DE|Xtrackers S&P 500 Equal Weight Swap UCITS 1D ETF|Broad Market / Other|Broad Market / Other|37.39|1.16||1.16|2|EUR
+BCFJ.DE|UBS MSCI World Selection UCITS hEUR dis ETF|Broad Market / Other|Broad Market / Other|25.14|1.15||1.15|2|EUR
+XHYG.DE|Xtrackers II EUR High Yield Corporate Bond UCITS 1D ETF|Fixed Income|Bonds|15.35|5.27|-4.13|1.14|4|EUR
+MWOL.DE|Amundi Prime Global UCITS Dist ETF|Broad Market / Other|Broad Market / Other|45.49|1.11||1.11|1|EUR
+TRD7.DE|Invesco US Treasury Bond 3-7 Year UCITS ETF Dist|Fixed Income|Bonds|34.42|3.99|-3.02|0.97|4|EUR
+JPVD.DE|JPM US Val Eq Active UCITS ETF - USD (dist)|Broad Market / Other|Broad Market / Other|35.53|0.95||0.95|1|EUR
+UIMM.DE|UBS MSCI World Socially Responsible UClTS USD dis ETF|Broad Market / Other|Broad Market / Other|187.98|0.87|0.07|0.94|2|EUR
+10AJ.DE|Amundi FTSE EPRA NAREIT Global UCITS Dist ETF|Broad Market / Other|Broad Market / Other|59.34|2.54|-1.62|0.93|1|EUR
+CBUL.DE|iShares USD TIPS 0-5 UCITS EUR Hedged (Dist) UCITS ETF|Broad Market / Other|Broad Market / Other|4.16|5.92|-10.99|0.92|2|EUR
+US4E.DE|State Street SPDR S&P 400 U.S. Mid Cap UCITS ETF|Broad Market / Other|Broad Market / Other|34.04|0.86||0.86|4|EUR
+XZEG.DE|Xtrackers II ESG Global Government Bond UCITS 4D - EUR Hedged ETF|Fixed Income|Bonds|5.46|2.6|-1.75|0.85|4|EUR
+US4D.DE|StSt SPDR S&P 400 U.S. Mid Cap UCITS ETF Dist|Broad Market / Other|Broad Market / Other|33.15|0.82||0.82|4|EUR
+WEBI.DE|Amundi Core MSCI USA UCITS Dist ETF|Broad Market / Other|Broad Market / Other|53.6|0.77||0.77|1|EUR
+G1CD.DE|Invesco Global Clean Energy UCITS ETF Dist|Energy|Energy|17.58|1.13|-0.38|0.75|4|EUR
+S5SD.DE|UBS S&P 500 Scored & Screened UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|45.63|0.75||0.75|2|EUR
+XISP.DE|Xtrackers S&P 500 Swap II UCITS - 1D ETF|Broad Market / Other|Broad Market / Other|38.43|0.7||0.7|2|EUR
+WEBP.DE|Amundi S&P 500 Climate Paris Aligned UCITS Dist ETF|Broad Market / Other|Broad Market / Other|30.86|0.69||0.69|1|EUR
 BE26.DE|Invesco BulletShares 2026 EUR Corporate Bond UCITS - Dist ETF|Fixed Income|Bonds|5.44|0.65||0.65|1|EUR
+SYBY.DE|StSt SPDR Bloomberg U.S. TIPS UCITS ETF Dist|Broad Market / Other|Broad Market / Other|25.74|5.62|-9.21|0.62|2|EUR
+SYBR.DE|StSt SPDR BBG 1-10 Y U.S. Corpo Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|27.57|4.34|-3.84|0.5|2|EUR
+BCFN.DE|UBS Nasdaq-100 UCITS ETF USD dis|Information Technology|Technology Hardware & Software|30.53|0.42||0.42|2|EUR
+SYBJ.DE|StSt SPDR Bloomberg Euro HY Bond UCITS ETF Dist|Fixed Income|Bonds|49.95|5.41|-23.48|0.41|2|EUR
+JPGD.DE|JPM US Gro Eq Active UCITS ETF - USD (dist)|Broad Market / Other|Broad Market / Other|33.44|0.36||0.36|1|EUR
+JAUD.DE|JPM US Equity Active UCITS ETF - USD (dist)|Broad Market / Other|Broad Market / Other|34.17|0.36||0.36|1|EUR
+IUSC.DE|iShares MSCI EM Latin America UCITS ETF USD D|Broad Market / Other|Broad Market / Other|17.37|3.65|-3.32|0.34|2|EUR
+JYEH.DE|JPMorgan Global High Yield Corporate Bond Multi-Factor UCITS ETF EUR Hedged (dist)|Fixed Income|Bonds|88.66|5.27|-9.74|0.27|2|EUR
+EUNY.DE|iShares EM Dividend UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|16.84|5.11|-10.56|0.11|4|EUR
+XDGE.DE|Xtrackers USD Corporate Bond UCITS 2D EUR Hedged ETF|Fixed Income|Bonds|9.6|5.1|-7.41|0.1|4|EUR
+UDHY.DE|iShares Broad $ High Yield Corp Bd UCITS ETF USD D|Fixed Income|Bonds|4.25|5.1|-19.71|0.1|3|EUR
+UIM3.DE|UBS FTSE 100 UCITS ETF GBP dis|Broad Market / Other|Broad Market / Other|121.88|2.57|-2.56|0.01|2|EUR
+4UB9.DE|UBS MSCI World SR UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|23.83|1.01|-1.07|-0.06|2|EUR
+6PSA.DE|Invesco RAFI US Fundamental Value UCITS ETF Dist|Broad Market / Other|Broad Market / Other|42.58|1.06|-1.15|-0.09|4|EUR
+XUTD.DE|Xtrackers II US Treasuries UCITS ETF 1D|Broad Market / Other|Broad Market / Other|176.87|3.39|-3.48|-0.09|4|EUR
+DX2S.DE|Xtrackers S&P ASX 200 UCITS 1D ETF|Broad Market / Other|Broad Market / Other|45.65|2.62|-2.76|-0.14|2|EUR
+MD4X.DE|Amundi MDAX UCITS Dist ETF|Broad Market / Other|Broad Market / Other|145.18|1.83|-2.01|-0.19|1|EUR
+6TVL.DE|Amundi STOXX Europe 600 Consumer Discretionary UCITS Dist ETF|Consumer Discretionary|Consumer Discretionary|37.51|1.52|-1.71|-0.19|1|EUR
+XZDW.DE|Xtrackers MSCI World High Dividend Yield ESG UCITS ETF|Broad Market / Other|Broad Market / Other|41.22|1.87|-2.06|-0.2|4|EUR
+SXRH.DE|iShares $ TIPS 0-5 UCITS ETF USD Dist|Broad Market / Other|Broad Market / Other|4.48|4.79|-13.08|-0.21|2|EUR
+QDVL.DE|iShares   Corp Bond 0-3Yr ESG SRI UCITS ETF EUR D|Fixed Income|Bonds|4.91|2.8|-3.15|-0.35|2|EUR
+SYBS.DE|State Street SPDR Bloomberg Sterling Corporate Bond UCITS ETF|Fixed Income|Bonds|60.75|4.63|-13.47|-0.37|2|EUR
+SYBQ.DE|StSt SPDR BBG 0-5 Y Strlg Corp Bd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|34.94|4.54|-16.88|-0.46|2|EUR
+VIGB.DE|VanEck iBoxx EUR Sov Cp AAA-AA 1-5 UC ETF|Broad Market / Other|Broad Market / Other|18.88|1.38|-1.87|-0.49|2|EUR
+ECMF.DE|Invesco EUR Corp Bd ESG Mlt Factor UCITS ETF Dist|Broad Market / Other|Broad Market / Other|4.94|3.23|-3.78|-0.55|4|EUR
+SXRR.DE|iShares $ Floating Rate Bd UCITS ETF EUR Hgd Dist|Broad Market / Other|Broad Market / Other|4.21|4.39|-16.24|-0.61|2|EUR
+ZPR5.DE|StSt SPDR ICE BofA 0-5Y EMUSDGvtBd UCITS ETF Dist|Broad Market / Other|Broad Market / Other|25.51|4.38|-17.85|-0.62|2|EUR
+CBU4.DE|iShares iBond Dec 2028 Term $ Corp UCITS ETF USD D|Broad Market / Other|Broad Market / Other|4.77|4.34|-6.07|-0.66|4|EUR
+UEF7.DE|UBS BBG US Liquid Corp 1-5 UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|12.78|4.17|-7.36|-0.83|2|EUR
+UEEH.DE|iShares Edge MSCI World Minimum Volatility UCITS USD (Dist) ETF|Broad Market / Other|Broad Market / Other|6.65|1.4|-2.25|-0.85|2|EUR
+VUSC.DE|Vanguard USD Corpo 1-3 Year Bd UCITS ETF USD D|Broad Market / Other|Broad Market / Other|45.75|4.13|-8.3|-0.87|12|EUR
+XBAG.DE|Xtrackers II ESG Global Aggregate Bond UCITS 1D ETF|Fixed Income|Bonds|34.83|3.04|-3.95|-0.91|4|EUR
+ASRG.DE|BNPP Easy EUR HY SRI Fossil Free UCITS ETF Dis|Broad Market / Other|Broad Market / Other|8.87|4.06|-19.82|-0.94|1|EUR
+QDVY.DE|iShares $ Floating Rate Bd UCITS ETF USD Dist|Broad Market / Other|Broad Market / Other|4.75|4.05|-17.78|-0.95|2|EUR
+XHY1.DE|Xtrackers II Rolling Target Maturity Sept 2027 EUR High Yield UCITS ETF|Fixed Income|Bonds|8.57|4.03|-15.05|-0.97|2|EUR
+APXJ.DE|Amundi MSCI Pacific Ex Japan SRI Climate Paris Aligned UCITS DR - EUR (D) ETF|Broad Market / Other|Broad Market / Other|10.02|2.6|-3.64|-1.04|1|EUR
+WELL.DE|Amundi S&P World Information technology Screened UCITS Dist ETF|Information Technology|Technology Hardware & Software|26.39|0.27|-1.33|-1.06|1|EUR
+IUSP.DE|iShares JPM EM Local Govt Bond UCITS ETF USD D|Fixed Income|Bonds|40.75|3.93|-15.07|-1.07|3|EUR
 CBU8.DE|iShares iBond Dec 2026 Term $ Corp UCITS ETF USD D|Broad Market / Other|Broad Market / Other|4.72|3.92|-12.43|-1.08|4|EUR
+IS3L.DE|iShares $ Ultrashort Bond UCITS ETF USD Dist|Fixed Income|Bonds|93.92|3.88|-16.25|-1.12|4|EUR
+IQQN.DE|iShares MSCI North America UCITS USD (Dist) ETF|Broad Market / Other|Broad Market / Other|129.66|0.59|-1.72|-1.13|4|EUR
+EXHC.DE|iShares eb.rexx Government Germany 2.5-5.5yr UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|92.86|1.08|-2.22|-1.15|3|EUR
+IQQB.DE|iShares MSCI Brazil UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|23.5|3.84|-11.27|-1.16|4|EUR
+LUTL.DE|Amundi STOXX Europe 600 Utilities UCITS Dist ETF|Utilities|Utilities|162.28|3.19|-4.34|-1.16|1|EUR
+IBCN.DE|iShares   Govt Bond 3-5yr UCITS ETF EUR (Dist)|Fixed Income|Bonds|156.77|2.49|-3.74|-1.26|2|EUR
+ZPRG.DE|State Street SPDR S&P Global Dividend Aristocrats UCITS ETF|Broad Market / Other|Broad Market / Other|36.07|3.72|-7.73|-1.28|4|EUR
+IS3F.DE|iShares $ Corp Bd Int Rate Hgd UCITS ETF USD Dist|Broad Market / Other|Broad Market / Other|98.34|3.71|-17.28|-1.29|4|EUR
+ZSRI.DE|BNP Paribas Easy MSCI Europe SRI PAB UCITS ETF|Broad Market / Other|Broad Market / Other|34.92|2.26|-3.59|-1.33|1|EUR
+EXV5.DE|iShares STOXX Europe 600 Automobiles & Parts UCITS (DE) EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|39.42|3.65|-23.84|-1.35|2|EUR
+DXS1.DE|Xtrackers II GBP Overnight Rate Swap UCITS 1D ETF|Broad Market / Other|Broad Market / Other|218.46|3.64|-14.4|-1.36|2|EUR
+LGQI.DE|Amundi Global Equity Quality Income UCITS ETF D|Broad Market / Other|Broad Market / Other|170.6|3.0|-4.39|-1.39|1|EUR
+TRD1.DE|Invesco US Treasury Bond 0-1 Year UCITS ETF Dist|Fixed Income|Bonds|38.17|3.6|-14.48|-1.4|4|EUR
+IUSU.DE|iShares $ Treasury Bd 1-3yr UCITS ETF USD Dist|Fixed Income|Bonds|119.42|3.58|-7.16|-1.42|2|EUR
+EXI2.DE|iShares Dow Jones Global Titans 50 UCITS (DE) EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|115.72|0.32|-1.78|-1.45|3|EUR
+IBCC.DE|iShares $ Treasury Bond 0-1yr UCITS ETF USD D|Fixed Income|Bonds|4.7|3.5|-27.28|-1.5|2|EUR
+INDU.DE|Amundi STOXX Europe 600 Industrials UCITS Dist ETF|Industrials|Industrials|205.35|1.28|-2.91|-1.63|1|EUR
+EIGC.DE|Franklin Euro IG Corporate UCITS ETF|Fixed Income|Bonds|25.74|3.32|-5.48|-1.68|2|EUR
+UEFF.DE|UBS Core BBG US Treasury 1-3 UCITS USD dis ETF|Fixed Income|Bonds|22.83|3.21|-6.78|-1.79|2|EUR
+SXRF.DE|iShares $ Intermediate Credit Bond UCITS ETF USD D|Fixed Income|Bonds|4.47|3.14|-8.67|-1.86|3|EUR
+IB28.DE|iShares iBonds Dec 2028 Term EUR Corp UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|5.11|3.04|-6.46|-1.96|4|EUR
+PJS1.DE|PIMCO Euro Short Maturity UCITS ETF EUR Inc|Broad Market / Other|Broad Market / Other|97.24|2.93|-9.97|-2.07|12|EUR
+EHLT.DE|Amundi STOXX Europe 600 Healthcare UCITS Dist ETF|Health Care|Pharmaceuticals & Biotech|219.85|1.37|-3.45|-2.08|1|EUR
+CEBD.DE|iShares iBond Dec 2027 Term   Corp UCITS ETF EUR D|Broad Market / Other|Broad Market / Other|5.11|2.83|-10.18|-2.17|4|EUR
+AK8C.DE|Amundi Global Government Tilted Green Bond UCITS DIST ETF|Fixed Income|Bonds|18.08|2.8|-9.59|-2.2|1|EUR
 LEEU.DE|Amundi FTSE EPRA Europ Real Estate UCITS ETF EUR D|Real Estate|Real Estate|30.32|2.77|-20.23|-2.23|1|EUR
 IB26.DE|iShares iBonds Dec 2026 Term EUR Corp UCITS EUR (Dist) ETF|Broad Market / Other|Broad Market / Other|5.04|2.75|-13.08|-2.25|4|EUR
+LYPU.DE|Amundi Australia S&P/ASX 200 UCITS ETF Dist|Broad Market / Other|Broad Market / Other|56.06|2.75|-12.47|-2.25|1|EUR
+UIM9.DE|UBS MSCI Canada UCITS ETF CAD dis|Broad Market / Other|Broad Market / Other|60.54|1.38|-3.66|-2.28|2|EUR
+ZPRA.DE|State Street SPDR S&P Pan Asia Dividend Aristocrats UCITS ETF|Broad Market / Other|Broad Market / Other|55.08|2.66|-17.31|-2.34|2|EUR
+EUN6.DE|iShares   Govt Bond 0-1yr UCITS ETF EUR D|Fixed Income|Bonds|99.58|1.93|-4.27|-2.35|2|EUR
+UIMY.DE|UBS Factor MSCI EMU Low Volatility UCITS EUR dis ETF|Broad Market / Other|Broad Market / Other|20.75|2.64|-12.39|-2.36|1|EUR
+IS0Y.DE|iShares   Cp Bd IntRt Hedg ESG SRI UCITS ETF EURD|Broad Market / Other|Broad Market / Other|98.15|2.63|-15.52|-2.37|2|EUR
+EUNJ.DE|iShares MSCI Pacific ex-Japan UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|49.29|2.61|-5.13|-2.39|3|EUR
+EFRN.DE|iShares Floating Rate Bond Advanced UCITS ETF|Fixed Income|Bonds|5.04|2.57|-22.0|-2.43|2|EUR
+ASR5.DE|BNPP Easy EUR Corp Bond SRI PAB 3-5Y UCITS ETF D|Fixed Income|Bonds|9.15|2.51|-15.22|-2.49|1|EUR
+EUED.DE|iShares UltraShort Bond ESG SRI UCITS EUR (Dist) ETF|Fixed Income|Bonds|5.02|2.46|-20.3|-2.54|4|EUR
+IUSB.DE|iShares Global Timber & Forestry UCITS ETF USD D|Broad Market / Other|Broad Market / Other|19.08|2.43|-12.95|-2.57|2|EUR
+IS3M.DE|Ishs Eur Ultrashort Bd Ucits Etf (Dist)|Broad Market / Other|Broad Market / Other|100.8|2.39|-20.74|-2.61|4|EUR
+UIM6.DE|UBS MSCI USA UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|676.86|0.55|-3.17|-2.62|2|EUR
+IBCA.DE|iShares   Govt Bond 1-3yr UCITS ETF EUR Dist|Fixed Income|Bonds|140.61|2.15|-7.23|-2.85|2|EUR
+IQQ9.DE|iShares BIC 50 UCITS ETF|Broad Market / Other|Broad Market / Other|19.37|2.13|-12.03|-2.87|2|EUR
+EQQQ.DE|Invesco EQQQ NASDAQ-100 UCITS ETF Dist|Information Technology|Technology Hardware & Software|643.2|0.27|-3.15|-2.88|4|EUR
+CBUD.DE|iShares MSCI Europe SRI UCITS EUR Hedged (Dist) ETF|Broad Market / Other|Broad Market / Other|5.9|1.92|-4.8|-2.89|4|EUR
+XU6C.DE|BNPP Easy MSCI Emerging SRI PAB UCITS ETF|Broad Market / Other|Broad Market / Other|125.84|2.03|-5.22|-2.97|1|EUR
+ASR3.DE|BNPP Easy EUR Corp Bond SRI PAB 1-3Y UCITS ETF D|Fixed Income|Bonds|9.68|1.96|-26.32|-3.04|1|EUR
+FVSH.DE|Franklin Euro Short Maturity UCITS ETF (Dis)|Broad Market / Other|Broad Market / Other|25.82|1.9|-13.84|-3.1|1|EUR
+XUCS.DE|Xtrackers MSCI USA Consumer Staples UCITS ETF 1D|Consumer Staples|Consumer Staples|51.15|1.63|-4.74|-3.11|2|EUR
+EXX6.DE|iShares eb.rexx Government Germany 10.5+yr UCITS (DE) ETF|Broad Market / Other|Broad Market / Other|110.3|1.85|-8.64|-3.15|3|EUR
+IUSW.DE|iShares MSCI Saudi Arabia Capped UCITS ETF USD D|Broad Market / Other|Broad Market / Other|4.54|1.66|-25.73|-3.34|1|EUR
+FUSD.DE|Fidelity US Quality Income UCITS Inc-USD ETF|Broad Market / Other|Broad Market / Other|12.45|1.35|-4.7|-3.35|4|EUR
 26TP.DE|iShares iBonds Dec 2026 Term Italy Govt Bond UCITS EUR (Dist) ETF|Fixed Income|Bonds|5.08|1.64|-6.35|-3.36|3|EUR
+BJLH.DE|BNP Paribas Easy JPMTilted EMU GovernmentBond IG 1-3Y - UCITS Capitalisation ETF|Broad Market / Other|Broad Market / Other|10.19|1.57|-23.02|-3.43|1|EUR
+EUNU.DE|iShares Core Gl Aggregate Bd UCITS ETF USD Dis|Broad Market / Other|Broad Market / Other|3.96|1.56|-24.12|-3.44|1|EUR
+EUN3.DE|iShares Global Govt Bond UCITS ETF USD Dist|Fixed Income|Bonds|79.73|1.53|-22.41|-3.47|1|EUR
+IQQ5.DE|iShares MSCI Turkey UCITS USD (Dist) ETF|Broad Market / Other|Broad Market / Other|18.78|1.5|-21.8|-3.5|2|EUR
+ICGB.DE|iShares China CNY Bond UCITS ETF USD (Dist)|Fixed Income|Bonds|5.48|1.49|-14.84|-3.51|2|EUR
+WELV.DE|Amundi S&P World Materials Screened UCITS Dist ETF|Materials|Materials|14.44|1.43|-17.41|-3.57|1|EUR
+XCJD.DE|Xtrackers MSCI Japan Climate Transition UCITS ETF|Broad Market / Other|Broad Market / Other|43.64|1.4|-7.34|-3.6|4|EUR
+DRGE.DE|L&G China CNY Bond UCITS EUR Dist ETF|Fixed Income|Bonds|11.59|1.33|-19.23|-3.67|2|EUR
+DRGN.DE|L&G China CNY Bond UCITS ETF USD Dist|Fixed Income|Bonds|10.1|1.32|-19.75|-3.68|2|EUR
+LHKG.DE|Amundi MSCI China ESG Selection Extra UCITS Dist ETF|Broad Market / Other|Broad Market / Other|22.26|1.3|-20.6|-3.7|1|EUR
+UEFY.DE|UBS SBI Foreign AAA-BBB 1-5 ESG UCITS CHF dis ETF|Broad Market / Other|Broad Market / Other|12.47|1.21|-5.66|-3.79|2|EUR
+UBU5.DE|UBS MSCI USA Value UCITS USD dis ETF|Broad Market / Other|Broad Market / Other|132.98|1.19|-7.86|-3.81|2|EUR
+XDWL.DE|Xtrackers MSCI World UCITS 1D ETF|Broad Market / Other|Broad Market / Other|119.91|1.15|-6.37|-3.85|4|EUR
+XDWY.DE|Xtrackers MSCI World Screened UCITS 1D ETF|Broad Market / Other|Broad Market / Other|28.99|1.05|-7.04|-3.95|4|EUR
+LYYA.DE|Amundi MSCI World Swap II UCITS ETF Dist|Broad Market / Other|Broad Market / Other|444.11|1.03|-10.95|-3.97|1|EUR
+FRCJ.DE|UBS MSCI Japan Socially Responsible UCITS JPY dis ETF|Broad Market / Other|Broad Market / Other|32.88|0.96|-8.77|-4.04|2|EUR
+IUSD.DE|iShares MSCI World Islamic UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|60.48|0.93|-5.68|-4.07|2|EUR
+IUS4.DE|iShares MSCI Japan Small Cap UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|55.52|0.92|-12.8|-4.08|1|EUR
+6TVM.DE|Amundi Core S&P 500 Swap Etf|Broad Market / Other|Broad Market / Other|71.68|0.89|-34.54|-4.11|1|EUR
+UEFZ.DE|UBS SBI Foreign AAA-BBB 5-10 ESG UCITS CHF dis ETF|Broad Market / Other|Broad Market / Other|14.88|0.88|-16.68|-4.12|2|EUR
+LYPS.DE|Amundi Core S&P 500 Swap UCITS EUR Dist ETF|Broad Market / Other|Broad Market / Other|71.72|0.85|-6.65|-4.15|1|EUR
+XD9D.DE|Xtrackers MSCI USA UCITS 1D ETF|Broad Market / Other|Broad Market / Other|27.05|0.82|-6.77|-4.18|4|EUR
+36BB.DE|iShares MSCI Wld Cons Dscrt Sec Adv UCITS ETF USDD|Broad Market / Other|Broad Market / Other|8.42|0.81|-9.56|-4.19|2|EUR
+IQQK.DE|iShares MSCI Korea UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|96.41|0.42|-4.67|-4.25|2|EUR
+DJAM.DE|Amundi Dow Jones Industrial Average UCITS ETF Dist|Industrials|Industrials|481.2|0.71|-15.89|-4.29|1|EUR
+JREI.DE|JPM Japan Rsrch Enh Idx Equity Actv UCITS ETF USDD|Broad Market / Other|Broad Market / Other|35.1|0.66|-23.51|-4.34|3|EUR
+XCUD.DE|Xtrackers MSCI USA Climate Transition UCITS ETF|Broad Market / Other|Broad Market / Other|54.06|0.63|-16.76|-4.37|4|EUR
+IQQH.DE|iShares Global Clean Energy Trnstn UCITS ETF USD D|Energy|Energy|8.07|0.62|-19.92|-4.38|2|EUR
+IUS3.DE|iShares S&P SmallCap 600 UCITS ETF USD (Dist)|Broad Market / Other|Broad Market / Other|102.86|0.52|-27.12|-4.48|1|EUR
+UIMP.DE|UBS MSCI USA Socially Responsible UClTS USD dis ETF|Broad Market / Other|Broad Market / Other|275.1|0.41|-15.71|-4.59|2|EUR
+UBUT.DE|UBS Factor MSCI USA Qlty Scrnd UCITS ETF USD dis|Broad Market / Other|Broad Market / Other|65.42|0.37|-14.3|-4.63|2|EUR
+EXXT.DE|iShares Nasdaq-100 UCITS (DE) ETF|Information Technology|Technology Hardware & Software|255.95|0.13|-20.59|-4.87|2|EUR
